@@ -51,7 +51,7 @@ test("explicitwaitforelement",async({page})=>{
     console.log(autosuggesttion)
     
     })
-    test.only("pagenavigation", async({page})=>{
+    test("pagenavigation", async({page})=>{
         await page.goto("https://the-internet.herokuapp.com/")
         await page.locator("#username").fill("tosmith")
         await page.locator("#password").fill("SuperSecretPassword!")
@@ -61,7 +61,7 @@ test("explicitwaitforelement",async({page})=>{
         ])
         await expect(page).toHaveURL(/secure/)
 })
-test.only('pagenavigation1', async ({ page }) => {
+test('pagenavigation1', async ({ page }) => {
 
   await page.goto('https://www.amazon.com/')
 
