@@ -1,0 +1,43 @@
+
+{
+    "url": "https://demoqa.com/automation-practice-form",
+    "students": [
+        {
+            "testCase": "Verify student registration with valid data",
+            "firstName": "Rahul",
+            "lastName": "Sharma",
+            "email": "rahul@gmail.com",
+            "gender": "Male",
+            "mobile": "9876543210",
+            "dateOfBirth": {
+                "day": "15",
+                "month": "May",
+                "year": "1998"
+            },
+            "subjects": [
+                "Maths",
+                "English"
+            ],
+            "hobbies": [
+                "Sports",
+                "Music"
+            ],
+            "picture": "sample.png",
+            "currentAddress": "Madhapur, Hyderabad",
+            "state": "NCR",
+            "city": "Delhi",
+            "expectedResult": {
+                "message": "Thanks for submitting the form",
+                "studentName": "Rahul Sharma",
+                "email": "rahul@gmail.com",
+                "gender": "Male",
+                "mobile": "9876543210",
+                "dateOfBirth": "15 May,1998",
+                "subjects": "Maths, English",
+                "hobbies": "Sports, Music",
+                "address": "Madhapur, Hyderabad",
+                "stateAndCity": "NCR Delhi"
+            }
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+
+[
+    {
+        "firstName": "Rahul",
+        "lastName": "Sharma",
+        "email": "rahul@example.com",
+        "gender": "Male",
+        "mobile": "9876543210",
+        "dateOfBirth": "15 May 1995",
+        "subjects": ["Maths", "English"],
+        "hobbies": ["Sports", "Reading"],
+        "currentAddress": "Madhapur, Hyderabad, Telangana",
+        "state": "NCR",
+        "city": "Delhi"
+    },
+    {
+        "firstName": "Priya",
+        "lastName": "Reddy",
+        "email": "priya@example.com",
+        "gender": "Female",
+        "mobile": "9876543211",
+        "dateOfBirth": "20 June 1998",
+        "subjects": ["Physics", "Chemistry"],
+        "hobbies": ["Music", "Reading"],
+        "currentAddress": "Kondapur, Hyderabad, Telangana",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow"
+    }
+]

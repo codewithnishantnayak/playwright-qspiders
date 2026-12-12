@@ -1,0 +1,25 @@
+
+{
+    "url": "https://www.saucedemo.com/",
+    "sortOption": "lohi",
+    "customerDetails": {
+        "firstName": "Rahul",
+        "lastName": "Sharma",
+        "postalCode": "500081"
+    },
+    "expectedResult": {
+        "inventoryTitle": "Products",
+        "cartTitle": "Your Cart",
+        "checkoutTitle": "Checkout: Your Information",
+        "overviewTitle": "Checkout: Overview",
+        "completeTitle": "Checkout: Complete!",
+        "orderConfirmationMessage": "Thank you for your order!",
+        "cartCount": "1",
+        "quantity": "1",
+        "inventoryPath": "/inventory.html",
+        "cartPath": "/cart.html",
+        "checkoutPath": "/checkout-step-one.html",
+        "overviewPath": "/checkout-step-two.html",
+        "completePath": "/checkout-complete.html"
+    }
+}

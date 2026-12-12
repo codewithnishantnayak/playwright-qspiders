@@ -1,0 +1,52 @@
+
+{
+    "valid": [
+        {
+            "id": 1,
+            "url": "https://www.saucedemo.com/",
+            "username": "standard_user",
+            "password": "secret_sauce",
+            "assertion": "https://www.saucedemo.com/inventory.html"
+        },
+        {
+            "id": 2,
+            "url": "https://www.saucedemo.com/",
+            "username": "problem_user",
+            "password": "secret_sauce",
+            "assertion": "https://www.saucedemo.com/inventory.html"
+        },
+        {
+            "id": 3,
+            "url": "https://www.saucedemo.com/",
+            "username": "performance_glitch_user",
+            "password": "secret_sauce",
+            "assertion": "https://www.saucedemo.com/inventory.html"
+        }
+    ],
+    "invalid": [
+        {
+            "id": 1,
+            "url": "https://www.saucedemo.com/",
+            "username": "invalid_user",
+            "password": "secret_sauce",
+            "assertion": "https://www.saucedemo.com/",
+            "errorMessage": "Epic sadface: Username and password do not match any user in this service"
+        },
+        {
+            "id": 2,
+            "url": "https://www.saucedemo.com/",
+            "username": "standard_user",
+            "password": "wrong_password",
+            "assertion": "https://www.saucedemo.com/",
+            "errorMessage": "Epic sadface: Username and password do not match any user in this service"
+        },
+        {
+            "id": 3,
+            "url": "https://www.saucedemo.com/",
+            "username": "",
+            "password": "secret_sauce",
+            "assertion": "https://www.saucedemo.com/",
+            "errorMessage": "Epic sadface: Username is required"
+        }
+    ]
+}
